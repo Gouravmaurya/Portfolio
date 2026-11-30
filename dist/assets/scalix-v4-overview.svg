@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" fill="none">
+  <defs><pattern id="lines" width="80" height="12" patternUnits="userSpaceOnUse"><path d="M0 5H64" stroke="#a1a8b3" stroke-width="2"/></pattern></defs>
+  <rect width="1000" height="720" fill="#0a1525"/>
+  <g opacity=".7">
+    <g transform="translate(630 80) rotate(24)"><rect width="135" height="180" fill="#e7e8e6"/><rect x="16" y="24" width="105" height="130" fill="url(#lines)"/></g>
+    <g transform="translate(825 100) rotate(-18)"><rect width="125" height="170" fill="#fff"/><rect x="14" y="22" width="99" height="125" fill="url(#lines)"/></g>
+    <g transform="translate(730 340) rotate(38)"><rect width="145" height="200" fill="#e7e8e6"/><rect x="18" y="26" width="110" height="150" fill="url(#lines)"/></g>
+    <g transform="translate(902 410) rotate(-26)"><rect width="130" height="180" fill="#fff"/><rect x="16" y="22" width="100" height="135" fill="url(#lines)"/></g>
+  </g>
+  <text x="60" y="80" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700">Scalix Studio</text>
+  <text x="940" y="79" text-anchor="end" fill="#dfc488" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">V4 / WEB EXPERIENCE</text>
+  <g font-family="Arial,sans-serif" font-size="70" font-weight="700" letter-spacing="-3">
+    <text x="60" y="272" fill="#fff">We build your</text><text x="60" y="349" fill="#fff">software.</text>
+    <text x="60" y="435" fill="#e4c77e">We automate</text><text x="60" y="512" fill="#e4c77e">your work.</text>
+  </g>
+  <path d="M60 580H940" stroke="#394352"/>
+  <text x="60" y="636" fill="#d2d7df" font-family="Arial,sans-serif" font-size="21">Interactive storytelling for a software &amp; AI studio.</text>
+</svg>

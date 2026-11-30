@@ -79,6 +79,38 @@
 .work .project-wide .tags { grid-column: 2; }
 .work .all-work { margin-top: 56px; border-color: #45463f; padding-top: 24px; font-size: 16px; align-items: center; }
 .work .all-work > span { font: 400 26px var(--serif); }
+/* Client covers use the projects' own imagery and brand colours. */
+.work .client-preview { padding: 0; }
+.work .preview-canvas {
+  position: absolute; inset: 0; overflow: hidden;
+  color: #1c211b; background: #f1eee6;
+  container-type: inline-size;
+}
+.work .preview-brand {
+  position: absolute; top: 8%; left: 7%; z-index: 2;
+  font: 600 5cqw/1.1 var(--sans); letter-spacing: -.03em;
+}
+.work .preview-title {
+  position: absolute; top: 26%; left: 7%; z-index: 2;
+  font: 400 8.5cqw/1.08 Georgia, serif; letter-spacing: -.04em;
+}
+.work .preview-scalix .preview-title { width: 43%; font-size: 6.8cqw; }
+.work .preview-scalix img {
+  position: absolute; width: 43%; height: 43%; top: 26%; right: 4%;
+  object-fit: cover; object-position: top; border-radius: 4px;
+}
+.work .preview-scalix img + img { width: 36%; height: 33%; top: 53%; right: 8%; }
+.work .preview-punjaab { color: #fff; background: #0c1a28; }
+.work .preview-punjaab > img { object-fit: cover; box-shadow: none; opacity: .55; }
+.work .preview-punjaab .preview-brand { color: #efd078; }
+.work .preview-punjaab .preview-title { top: 31%; font-size: 10cqw; }
+.work .preview-punjaab em { color: #efd078; }
+.work .preview-salon { color: #18392d; background: #f4eddf; }
+.work .preview-salon > img {
+  position: absolute; bottom: 0; height: 72%; object-fit: contain;
+  object-position: bottom; box-shadow: none;
+}
+.work .preview-salon .preview-title { top: 20%; left: 0; width: 100%; text-align: center; font-size: 10cqw; }
 @media(min-width:1700px) { .work { padding-left: max(6%,calc((100% - 1500px)/2)); padding-right: max(6%,calc((100% - 1500px)/2)); } }
 @media(max-width:900px) {
   .work .section-heading { grid-template-columns: 1.4fr 1fr; gap: 6%; }

@@ -269,7 +269,7 @@
     wipe('.about-photo img');
 
     rise('.about-copy');
-    if (!words('.expertise h3')) rise('.expertise h3', soft);
+    if (!words('.expertise h2')) rise('.expertise h2', soft);
     rise('.skill-row');
     if (!words('.experience h2')) rise('.experience h2', soft);
     rise('.timeline article');
@@ -383,7 +383,7 @@
   mm.add(REDUCED, () => {
     const els = gsap.utils.toArray([
       '.work .section-heading', '.work-intro', '.project-image', '.project-heading',
-      '.project-description', '.tags', '.about-photo', '.about-copy', '.expertise h3',
+      '.project-description', '.tags', '.about-photo', '.about-copy', '.expertise h2',
       '.skill-row', '.experience h2', '.timeline article', '.contact-main > p', '.contact-main h2',
     ].join(', '));
     if (!els.length) return;

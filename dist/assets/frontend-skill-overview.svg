@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" fill="none">
+  <rect width="1000" height="720" fill="#ede7dc"/>
+  <g fill="#242720">
+    <text x="64" y="72" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">FRONTEND SKILL / AI DEVELOPER TOOLING</text>
+    <text x="64" y="188" font-family="Georgia,serif" font-size="82">From brief</text>
+    <text x="64" y="278" font-family="Georgia,serif" font-size="82">to interface.</text>
+    <text x="67" y="330" font-family="Arial,sans-serif" font-size="22">A design and build workflow for Claude Code &amp; Codex.</text>
+  </g>
+  <path d="M64 390H936" stroke="#b8b7a8"/>
+  <g font-family="Arial,sans-serif">
+    <g fill="#5f664f" font-size="18" letter-spacing="2"><text x="64" y="446">01 / UNDERSTAND</text><text x="365" y="446">02 / BUILD</text><text x="666" y="446">03 / VERIFY</text></g>
+    <g fill="#242720" font-size="28"><text x="64" y="493">Product &amp; direction</text><text x="365" y="493">Interface &amp; motion</text><text x="666" y="493">Desktop &amp; mobile</text></g>
+    <g fill="#5e6257" font-size="20"><text x="64" y="535">Brief. Plan. Preview.</text><text x="365" y="535">Purposeful interactions.</text><text x="666" y="535">Rendered checks.</text></g>
+  </g>
+  <rect x="64" y="597" width="872" height="63" rx="4" fill="#242720"/>
+  <text x="91" y="637" fill="#ede7dc" font-family="monospace" font-size="23">/frontend-skill</text>
+  <text x="910" y="636" text-anchor="end" fill="#c0c8af" font-family="Arial,sans-serif" font-size="18">DESIGN → BUILD → CHECK</text>
+</svg>

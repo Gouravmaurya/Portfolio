@@ -68,7 +68,7 @@ html { scroll-padding-top: 24px; }
 
 /* Keep the dock clear of the content it floats over. */
 @media (min-width: 900px) {
-  :where(.work, .about, .experience, .contact) { padding-left: max(6%, 108px); }
+  :where(.work, .about, .skills, .experience, .contact) { padding-left: max(6%, 108px); }
   .work { padding-left: max(6%, 108px); }
   .hero { padding-left: max(4%, 108px); }
 }
@@ -93,6 +93,12 @@ html { scroll-padding-top: 24px; }
     transform: scaleX(0); transform-origin: left;
   }
   .dock-links a:hover::after, .dock-contact:hover::after { transform: scaleX(1); }
+}
+@media (max-width: 600px) {
+  .dock { gap: 12px; padding: 9px 10px; }
+  .dock-links { flex: 1; justify-content: space-between; gap: 8px; }
+  .dock-links a { letter-spacing: .25px; min-height: 44px; display: flex; align-items: center; }
+  .dock-contact { display: none; }
 }
 
 /* "SELECTED" needs its own box to rise in; it must not pick up the "WORK" accent. */
