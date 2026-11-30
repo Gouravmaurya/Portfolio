@@ -141,8 +141,10 @@
       const splitName = letters('.surname', settle + .38);
 
       /* Everything the split did not take is revealed as a block. */
+      // The dock's CSS transform centres it; its entrance must only change opacity.
+      tl.to('.dock', { opacity: 1, duration: .55, ease: 'power2.out' }, settle);
       const stage = [
-        ['.dock', 0], ['.hero-top', .05], ['.hero-intro', .19],
+        ['.hero-top', .05], ['.hero-intro', .19],
         ['.hero-aside', .25], ['.hero-photo figcaption', .25], ['.hero-bottom', .31],
       ];
       if (!splitTitle) stage.push(['#hero-title', .11]);
